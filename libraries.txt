@@ -1,0 +1,17 @@
+# ============================================================================
+# THƯ VIỆN CẦN CÀI TRONG ARDUINO IDE (Library Manager)
+# ============================================================================
+# 1. Cài Board ESP32:
+#    Arduino IDE -> Settings -> Additional Boards Manager URLs:
+#    https://espressif.github.io/arduino-esp32/package_esp32_index.json
+#    Sau đó vào Boards Manager -> tìm "esp32" by Espressif Systems -> Install
+#    Chọn board: "ESP32 Dev Module" (Partition Scheme: Default 4MB with spiffs/LittleFS)
+#
+# 2. Cài các thư viện sau trong Library Manager (Tools -> Manage Libraries):
+PubSubClient              # by Nick O'Leary (v2.8+)
+ArduinoJson               # by Benoit Blanchon (v6.21.x - khuyến nghị v6 để khớp StaticJsonDocument)
+Adafruit ADS1X15          # by Adafruit (kèm Adafruit BusIO)
+RTClib                    # by Adafruit (hỗ trợ DS3231)
+Adafruit SSD1306          # by Adafruit (kèm Adafruit GFX Library)
+OneWire                   # by Paul Stoffregen
+DallasTemperature         # by Miles Burton
